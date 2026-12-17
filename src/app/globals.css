@@ -227,22 +227,6 @@
 .citide-footer-mark.is-prefeitura{height:66px}
 .citide-footer-mark.is-citi{height:56px;filter:brightness(1.24) saturate(1.06)}
 @media(max-width:560px){.citide-footer-mark.is-prefeitura{height:44px}.citide-footer-mark.is-citi{height:36px}}
-/* Telas internas: fundo com leve gradiente azulado no lugar do branco chapado */
-.page-section{background:linear-gradient(180deg,#edf4fb 0%,#f8fbfe 100%)}
-.page-section.is-alt{background:linear-gradient(180deg,#e1edf8 0%,#f1f8fd 100%)}
-/* Telas internas: degrade azul continuo, branco so nos paineis de conteudo */
-.page-shell{background:radial-gradient(1200px 820px at 84% 0%,rgba(26,160,225,.34),transparent 60%),radial-gradient(900px 700px at 0% 28%,rgba(255,184,0,.05),transparent 55%),radial-gradient(1500px 1000px at 62% 86%,rgba(2,28,46,.55),transparent 70%),linear-gradient(180deg,#05406a 0%,#0867a8 40%,#0a6ba3 70%,#043b60 100%)}
-.page-hero{background:transparent}
-.page-section{background:transparent;border-top:0;padding:32px 0}
-.page-section.is-alt{background:transparent}
-.page-section.is-dark{background:transparent}
-.page-section > .citide-container{background:#fff;padding:42px 46px 44px;box-shadow:0 26px 60px rgba(1,16,29,.32)}
-.page-section.is-dark > .citide-container{background:transparent;padding:46px 0;box-shadow:none}
-.page-section.is-dark > .citide-container .citide-section-heading h2,
-.page-section.is-dark > .citide-container .page-aside{color:#fff}
-@media(max-width:700px){.page-section{padding:18px 0}.page-section > .citide-container{padding:28px 20px 32px}.page-section.is-dark > .citide-container{padding:30px 0}}
-.page-hero:after{background:repeating-linear-gradient(112deg,rgba(255,255,255,.05) 0 80px,rgba(255,255,255,0) 160px 300px);-webkit-mask-image:linear-gradient(100deg,#000 0%,#000 46%,transparent 88%);mask-image:linear-gradient(100deg,#000 0%,#000 46%,transparent 88%)}
-
 /* Rotas da pre-aceleracao no mesmo padrao institucional da home */
 .preaccel-page{background:var(--citi-background)}
 .preaccel-hero{position:relative;background:linear-gradient(110deg,rgba(3,40,66,.99) 0%,rgba(6,75,120,.94) 54%,rgba(8,103,168,.78) 100%);padding:34px 0 100px}
@@ -260,3 +244,19 @@
 .preaccel-form-card,.preaccel-status-card,.preaccel-not-found{border-color:rgba(255,255,255,.5);box-shadow:0 22px 55px rgba(1,16,29,.2)}
 @media(max-width:850px){.preaccel-hero-grid{padding-top:62px}}
 @media(max-width:560px){.preaccel-hero{padding-bottom:70px}.preaccel-utility-page{padding-top:36px}}
+
+/* Shell compartilhado com o mesmo ritmo visual da página inicial */
+.page-shell{background:var(--citi-background)}
+.page-hero{display:flex;align-items:center;min-height:620px;padding:82px 0 90px;background-color:var(--citi-navy);background-image:linear-gradient(110deg,rgba(3,40,66,.99) 0%,rgba(6,75,120,.88) 54%,rgba(8,103,168,.36) 100%),url("/images/sol%202.png");background-repeat:no-repeat;background-position:center,right 5vw center;background-size:cover,min(58vw,680px) auto}
+.page-hero .citide-container{width:min(1180px,86vw)}
+.page-hero h1{max-width:900px;font-size:clamp(58px,8vw,118px);line-height:.93}
+.page-lead{max-width:620px}
+.page-section{padding:84px 0;background:#fff;border-top:0}
+.page-section.is-alt{background:var(--citi-background)}
+.page-section.is-dark{background:linear-gradient(110deg,var(--citi-navy),var(--citi-blue-dark));color:#fff}
+.page-section>.citide-container,.page-section.is-dark>.citide-container{background:transparent;padding:0;box-shadow:none}
+.page-section.is-dark>.citide-container .citide-section-heading h2,.page-section.is-dark>.citide-container .page-aside{color:#fff}
+.page-section.is-dark .check-list>li{border-color:rgba(255,255,255,.2);color:#d3e3ea}
+.page-section.is-dark .check-list>li>svg{color:var(--citi-yellow)}
+@media(max-width:900px){.page-hero{min-height:620px;padding:70px 0 76px;background-position:center,right -12vw center;background-size:cover,78vw auto}.page-section{padding:76px 0}}
+@media(max-width:560px){.page-hero{min-height:620px;padding:56px 0 64px;background-position:center,right -30vw center;background-size:cover,112vw auto}.page-hero h1{font-size:58px}.page-section{padding:56px 0}}
